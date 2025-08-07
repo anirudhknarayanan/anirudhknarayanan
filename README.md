@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hey Guyss, I'm Anirudh...!
 
-<!--
-**anirudhknarayanan/anirudhknarayanan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my space on GitHub!  
+I'm a **Full Stack Developer** specializing in the **MERN stack** (MongoDB, Express.js, React.js, Node.js).
 
-Here are some ideas to get you started:
+💻 I love building clean, scalable web applications  
+🚀 Always exploring new technologies and improving my skills  
+🌱 Currently learning more about DevOps and cloud deployment  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### 📱 Connect with me:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/anirudh-k-narayanan-a576b935a/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anirudh_k_narayanan/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/AnirudhKn77?t=R69xyJd603yLHGS1um-I3Q&s=09)
